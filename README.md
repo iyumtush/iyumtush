@@ -96,7 +96,6 @@ Aspiring Software Engineer | B.Tech CSE @ KDK College of Engineering, Nagpur | F
 
 - ✅ Core Java Programming — Internshala (2025)
 - ✅ SQL for Data Analytics with AI — Internshala (2025)
-- ✅ Advanced Excel – Data Analytics — Infosys Springboard (2025)
 - ✅ AWS Cloud & Web Deployment Workshop — GFG KDKCE × AWS User Group Nagpur (2026)
 
 ---
