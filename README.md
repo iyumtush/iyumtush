@@ -115,6 +115,7 @@ tusharingale654@gmail.com
 
 <p align="center">
 
-### "No one knows what the outcome of your decision will be. So, choose whatever, you'll regret the least." - Levi Ackerman
+### "No one knows what the outcome of your decision will be. So, choose whatever, you'll regret the least." 
+### - Levi Ackerman
 
 </p>
