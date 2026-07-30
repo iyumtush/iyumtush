@@ -115,6 +115,6 @@ tusharingale654@gmail.com
 
 <p align="center">
 
-### 📈 Keep Learning • Keep Building • Keep Growing
+### "No one knows what the outcome of your decision will be. So, choose whatever, you'll regret the least." - Levi Ackerman
 
 </p>
