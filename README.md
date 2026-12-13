@@ -1,11 +1,11 @@
 <h1 align="center">Hi, I'm Tushar👋</h1>
 
 <h3 align="center">
-Aspiring Software Engineer | B.Tech CSE @ KDK College of Engineering, Nagpur | Full Stack Developer
+Aspiring Software Engineer | B.Tech CSE @ KDK College of Engineering, Nagpur | Software Engineer
 </h3>
 
 <p align="center">
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&center=true&vCenter=true&color=00F7FF&width=700&height=50&lines=Aspiring+Software+Engineer;Full+Stack+Developer+(React.js+%7C+Node.js);JavaScript+%26+Java+Developer;DSA+Enthusiast+%7C+Building+Real-World+Projects" />
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&center=true&vCenter=true&color=00F7FF&width=700&height=50&lines=Aspiring+Software+Engineer;Java+Developer+(React.js+%7C+Spring);Springboot+%26+Java+Developer;DSA+Enthusiast+%7C+Building+Real-World+Projects" />
 </p>
 
 <p align="center">
@@ -29,7 +29,7 @@ Aspiring Software Engineer | B.Tech CSE @ KDK College of Engineering, Nagpur | F
 <p align="left">
 
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" width="45"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" width="45"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/spring/spring-original.svg" width="45"/>
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/express/express-original.svg" width="45"/>
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" width="45"/>
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="45"/>
