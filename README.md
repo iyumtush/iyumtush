@@ -61,35 +61,14 @@ A full-stack personal finance platform for tracking transactions, managing budge
 
 ## 📄 CollegeDocs - Digital Document Management System
 
-**Production Live**
-
-🔗 https://collegedocs.qzz.io
-
+**Live:** https://collegedocs.qzz.io  
 **GitHub:** https://github.com/iyumtush/DOCCLG
 
-### Tech Stack
+A production-ready document management platform for an educational institution, streamlining document requests, approvals, and verification.
 
-- React.js
-- Node.js
-- Express.js
-- MySQL
-- JWT Authentication
-- AWS
-- Nodemailer
+**Tech Stack:** React.js, Node.js, Express.js, MySQL, AWS, JWT
 
-### Key Features
-
-- Multi-role dashboards (Student, Faculty & Admin)
-- Role-Based Access Control (RBAC)
-- Multi-Level Approval Workflow (Class Incharge → HOD)
-- Automated Certificate Generation
-- Digital Signature Support
-- QR Code Certificate Verification
-- Real-time Request Tracking
-- Automated Email Notifications
-- REST API Architecture
-- Production Deployment on AWS
-
+**Highlights:** Role-based dashboards, multi-level approvals, certificate generation, digital signatures, QR verification, request tracking, and email notifications.
 ---
 
 # 📊 GitHub Stats
