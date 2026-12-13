@@ -46,6 +46,19 @@ Aspiring Software Engineer | B.Tech CSE @ KDK College of Engineering, Nagpur | F
 
 # ⚙️ Featured Projects
 
+## 💸 FinMitra - AI-Powered Personal Finance & Wealth Platform
+
+**Live:** https://finmitra.dpdns.org  
+**GitHub:** https://github.com/iyumtush/finmitra
+
+A full-stack personal finance platform for tracking transactions, managing budgets, and getting AI-powered financial insights and advice.
+
+**Tech Stack:** React 18, Vite 5, Java 17, Spring Boot 3, MySQL/PostgreSQL, Gemini AI, JWT
+
+**Highlights:** AI financial adviser and insights, transaction and budget tracking, receipt OCR, and financial profile and goal management.
+
+---
+
 ## 📄 CollegeDocs - Digital Document Management System
 
 **Production Live**
