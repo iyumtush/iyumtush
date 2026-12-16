@@ -1,7 +1,7 @@
 <h1 align="center">Hi, I'm Tushar👋</h1>
 
 <h3 align="center">
-CS Grad
+
 </h3>
 
 <p align="center">
