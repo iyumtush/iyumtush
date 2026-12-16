@@ -1,7 +1,7 @@
 <h1 align="center">Hi, I'm Tushar👋</h1>
 
 <h3 align="center">
-Aspiring Software Engineer | B.Tech CSE @ KDK College of Engineering, Nagpur | Software Engineer
+CS Grad
 </h3>
 
 <p align="center">
