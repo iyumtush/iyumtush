@@ -5,7 +5,7 @@ Aspiring Software Engineer | B.Tech CSE @ KDK College of Engineering, Nagpur | S
 </h3>
 
 <p align="center">
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&center=true&vCenter=true&color=00F7FF&width=700&height=50&lines=Aspiring+Software+Engineer;Java+%C2%B7+Full+Stack+%C2%B7+DSA+%C2%B7+AI%2FML;(React.js+%7C+Spring);Springboot+%26+Java+Developer;DSA+Enthusiast+%7C+Building+Real-World+Projects" />
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&center=true&vCenter=true&color=00F7FF&width=700&height=50&lines=Aspiring+Software+Engineer;Java+%C2%B7+Full+Stack+%C2%B7+DSA+%C2%B7+AI%2FML;DSA+Enthusiast+%7C+Building+Real-World+Projects" />
 </p>
 
 <p align="center">
