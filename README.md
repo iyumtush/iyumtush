@@ -65,7 +65,7 @@ A full-stack personal finance platform for tracking transactions, managing budge
 ## 📄 CollegeDocs - Digital Document Management System
 
 **Live:** https://collegedocs.qzz.io  
-**GitHub:** https://github.com/iyumtush/DOCCLG
+**GitHub:** https://github.com/iyumtush/CollegeDocs
 
 A production-ready document management platform for an educational institution, streamlining document requests, approvals, and verification.
 
