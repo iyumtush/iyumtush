@@ -44,9 +44,10 @@
   <img src="https://skillicons.dev/icons?i=aws,azure,docker,git,linux,postman" alt="AWS, Azure, Docker, Git, Linux, Postman" />
 </p>
 
-
 ---
+
 # ⚙️ Featured Projects
+
 ---
 
 ## 📄 CollegeDocs - Digital Document Management System
