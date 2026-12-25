@@ -46,8 +46,21 @@
 
 
 ---
-
 # ⚙️ Featured Projects
+---
+
+## 📄 CollegeDocs - Digital Document Management System
+
+**Live:** https://collegedocs.qzz.io  
+**GitHub:** https://github.com/iyumtush/CollegeDocs
+
+A production-ready document management platform for an educational institution, streamlining document requests, approvals, and verification.
+
+**Tech Stack:** Java, Spring Boot, JPA/Hibernate, and React.
+
+**Highlights:** Role-based dashboards, multi-level approvals, certificate generation, digital signatures, QR verification, request tracking, and email notifications.
+
+---
 
 ## 💸 FinMitra - AI-Powered Personal Finance & Wealth Platform
 
@@ -60,18 +73,6 @@ A full-stack personal finance platform for tracking transactions, managing budge
 
 **Highlights:** AI financial adviser and insights, transaction and budget tracking, receipt OCR, and financial profile and goal management.
 
----
-
-## 📄 CollegeDocs - Digital Document Management System
-
-**Live:** https://collegedocs.qzz.io  
-**GitHub:** https://github.com/iyumtush/CollegeDocs
-
-A production-ready document management platform for an educational institution, streamlining document requests, approvals, and verification.
-
-**Tech Stack:** React.js, Node.js, Express.js, MySQL, AWS, JWT
-
-**Highlights:** Role-based dashboards, multi-level approvals, certificate generation, digital signatures, QR verification, request tracking, and email notifications.
 ---
 
 # 📊 GitHub Stats
