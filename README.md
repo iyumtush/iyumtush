@@ -48,8 +48,6 @@
 
 # ⚙️ Featured Projects
 
----
-
 ## 📄 CollegeDocs - Digital Document Management System
 
 **Live:** https://collegedocs.qzz.io  
