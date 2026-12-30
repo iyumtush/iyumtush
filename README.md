@@ -15,7 +15,6 @@
 ## 👨🏻‍💻 About Me
 
 - 🎓 B.Tech Computer Science & Engineering at **KDK College of Engineering, Nagpur (2023-2027)**
-- 💼 Completed **two industry internships** in Full Stack & Web Development
 - 🌐 Built and deployed **CollegeDocs**, a production-ready document management platform used by a real institution
 - 💻 Passionate about Full Stack Development, Software Engineering & REST APIs
 - 📚 Currently strengthening DSA, System Design, and scalable backend development
