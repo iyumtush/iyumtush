@@ -29,7 +29,7 @@
 **Languages and frameworks**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=java,spring,python,js,react,nodejs,html,css" alt="Java, Spring, Python, JavaScript, React, Node.js, HTML, CSS" />
+  <img src="https://skillicons.dev/icons?i=java,spring,js,react,nodejs,html,css" alt="Java, Spring, JavaScript, React, Node.js, HTML, CSS" />
 </p>
 
 **Databases**
